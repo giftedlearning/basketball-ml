@@ -1,0 +1,42 @@
+# === PRIVACY GUARDRAIL (SPEC-BML-001 REQ-NF-03 / DEC-03) ===
+# Never commit local practice recordings, raw frames, or private datasets
+*.mp4
+*.mov
+*.m4v
+*.avi
+*.mkv
+*.webm
+*.hevc
+datasets/
+local-recordings/
+raw-footage/
+
+# === SECRETS & LOCAL ENV ===
+.env
+.env.*
+!.env.example
+
+# === PYTHON (uv / pytest / Ruff) ===
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# === TYPESCRIPT / NODE (pnpm / Vite) ===
+node_modules/
+dist/
+.vite/
+coverage/
+
+# === ML ARTIFACTS & WEIGHTS ===
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.litertlm
+runs/
+
+# === OS / EDITOR NOISE ===
+.DS_Store
+Thumbs.db
